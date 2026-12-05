@@ -1,1 +1,1 @@
-# axljhn.github.io
+# just visit "axljhn.github.io" in any browser to view my portfolio
